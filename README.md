@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛡️ Phishing Email Detection Model
 
 A **machine learning cybersecurity project** built with Python and Scikit-learn to detect phishing emails with high accuracy.
@@ -85,3 +86,7 @@ Phishing Email Detection Model/
 
 ---
 *Cybersecurity ML Project — Built with Python, Scikit-learn & Streamlit*
+=======
+# Phishing-Email-detection-Model
+A Phishing Detection Model is a machine learning or AI-based system that identifies and detects phishing websites, emails, or messages designed to steal sensitive information such as usernames, passwords, banking details, and personal data.
+>>>>>>> 39fee175bc771e168fad33efcc5b0c9a975d0b2e
